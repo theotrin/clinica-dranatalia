@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Clínica Dra. Natália Carolaine - FAQ</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#B5915F",
+                        "forest-green": "#2A1C11",
+                        "sage-green": "#8C6E46",
+                        "light-beige": "#FAF8F5",
+                        "gold": "#D4AF37",
+                        "background-light": "#FAF8F5",
+                        "background-dark": "#2A1C11",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100">
+    <div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+        <!-- Header -->
+        <header
+            class="sticky top-0 z-50 flex items-center bg-white/80 dark:bg-background-dark/80 backdrop-blur-md px-4 py-3 border-b border-sage-green/10 justify-between">
+            <div class="flex items-center gap-2">
+                <a href="index.html"
+                    class="flex items-center justify-center p-2 rounded-full hover:bg-forest-green/5 dark:hover:bg-primary/10 text-forest-green dark:text-primary transition-colors"
+                    aria-label="Voltar para Home" title="Voltar para Home">
+                    <span class="material-symbols-outlined">arrow_back</span>
+                </a>
+                <div class="flex size-10 items-center justify-center rounded-lg bg-forest-green text-primary">
+                    <span class="material-symbols-outlined">health_metrics</span>
+                </div>
+                <h2 class="text-forest-green dark:text-slate-100 text-lg font-bold tracking-tight">Clínica Dra. Natália
+                    Carolaine</h2>
+            </div>
+            <a class="flex items-center gap-2 bg-forest-green text-white px-4 py-2 rounded-full text-xs font-bold hover:bg-forest-green/90 transition-colors"
+                href="https://wa.me/yournumber">
+                <span class="material-symbols-outlined text-sm">chat</span>
+                Agendar WhatsApp
+            </a>
+        </header>
+        <!-- Hero Section -->
+        <section class="relative bg-light-beige dark:bg-forest-green/20 py-12 px-6 overflow-hidden">
+            <div class="absolute inset-0 opacity-10 pointer-events-none"
+                data-alt="Abstract calming botanical pattern for health clinic background">
+                <svg height="100%" preserveaspectratio="none" viewbox="0 0 100 100" width="100%">
+                    <defs>
+                        <pattern height="20" id="leaf-pattern" patternunits="userSpaceOnUse" width="20" x="0" y="0">
+                            <path class="text-sage-green" d="M10 0 Q15 10 10 20 Q5 10 10 0" fill="currentColor"></path>
+                        </pattern>
+                    </defs>
+                    <rect fill="url(#leaf-pattern)" height="100%" width="100%"></rect>
+                </svg>
+            </div>
+            <div class="relative z-10 flex flex-col items-center text-center gap-4">
+                <h1 class="text-forest-green dark:text-primary text-4xl font-extrabold leading-tight tracking-tight">
+                    Dúvidas Frequentes
+                </h1>
+                <p class="text-sage-green dark:text-slate-300 text-base max-w-[320px] font-medium leading-relaxed">
+                    Tudo o que você precisa saber antes de agendar sua primeira sessão conosco.
+                </p>
+                <div class="mt-2 h-1 w-12 bg-gold rounded-full"></div>
+            </div>
+        </section>
+        <!-- FAQ Accordion Section -->
+        <main class="flex-1 p-4 flex flex-col gap-4 max-w-3xl mx-auto w-full">
+            <details
+                class="group bg-sage-green/10 dark:bg-sage-green/5 rounded-xl border border-sage-green/20 overflow-hidden"
+                open="">
+                <summary class="flex cursor-pointer items-center justify-between p-5 list-none">
+                    <p class="text-forest-green dark:text-slate-100 font-bold text-sm">A aplicação de Botox dói?</p>
+                    <span
+                        class="material-symbols-outlined text-gold group-open:rotate-45 transition-transform duration-300">add</span>
+                </summary>
+                <div class="px-5 pb-5 animate-in fade-in slide-in-from-top-1">
+                    <p
+                        class="text-sage-green dark:text-slate-300 text-sm leading-relaxed border-t border-sage-green/10 pt-4">
+                        É um procedimento bem tolerado. Utilizamos agulhas muito finas e, se necessário, anestésico
+                        tópico para minimizar qualquer desconforto.
+                    </p>
+                </div>
+            </details>
+            <details
+                class="group bg-sage-green/10 dark:bg-sage-green/5 rounded-xl border border-sage-green/20 overflow-hidden">
+                <summary class="flex cursor-pointer items-center justify-between p-5 list-none">
+                    <p class="text-forest-green dark:text-slate-100 font-bold text-sm">Vocês aceitam plano de saúde?</p>
+                    <span
+                        class="material-symbols-outlined text-gold group-open:rotate-45 transition-transform duration-300">add</span>
+                </summary>
+                <div class="px-5 pb-5">
+                    <p
+                        class="text-sage-green dark:text-slate-300 text-sm leading-relaxed border-t border-sage-green/10 pt-4">
+                        Realizamos atendimentos particulares, mas fornecemos nota fiscal e recibos detalhados para
+                        solicitação de reembolso junto ao seu plano de saúde.
+                    </p>
+                </div>
+            </details>
+            <details
+                class="group bg-sage-green/10 dark:bg-sage-green/5 rounded-xl border border-sage-green/20 overflow-hidden">
+                <summary class="flex cursor-pointer items-center justify-between p-5 list-none">
+                    <p class="text-forest-green dark:text-slate-100 font-bold text-sm">Quais são as formas de pagamento?
+                    </p>
+                    <span
+                        class="material-symbols-outlined text-gold group-open:rotate-45 transition-transform duration-300">add</span>
+                </summary>
+                <div class="px-5 pb-5">
+                    <p
+                        class="text-sage-green dark:text-slate-300 text-sm leading-relaxed border-t border-sage-green/10 pt-4">
+                        Aceitamos Pix, cartões de crédito/débito e dinheiro.
+                    </p>
+                </div>
+            </details>
+            <details
+                class="group bg-sage-green/10 dark:bg-sage-green/5 rounded-xl border border-sage-green/20 overflow-hidden">
+                <summary class="flex cursor-pointer items-center justify-between p-5 list-none">
+                    <p class="text-forest-green dark:text-slate-100 font-bold text-sm">Como funciona a avaliação
+                        estética inicial?</p>
+                    <span
+                        class="material-symbols-outlined text-gold group-open:rotate-45 transition-transform duration-300">add</span>
+                </summary>
+                <div class="px-5 pb-5">
+                    <p
+                        class="text-sage-green dark:text-slate-300 text-sm leading-relaxed border-t border-sage-green/10 pt-4">
+                        Nossa avaliação inicial é um momento dedicado a entender suas necessidades e expectativas.
+                        Analisamos sua pele, sua simetria facial e criamos um protocolo de tratamento 100% personalizado
+                        para você.
+                    </p>
+                </div>
+            </details>
+            <details
+                class="group bg-sage-green/10 dark:bg-sage-green/5 rounded-xl border border-sage-green/20 overflow-hidden">
+                <summary class="flex cursor-pointer items-center justify-between p-5 list-none">
+                    <p class="text-forest-green dark:text-slate-100 font-bold text-sm">Tem estacionamento no local?</p>
+                    <span
+                        class="material-symbols-outlined text-gold group-open:rotate-45 transition-transform duration-300">add</span>
+                </summary>
+                <div class="px-5 pb-5">
+                    <p
+                        class="text-sage-green dark:text-slate-300 text-sm leading-relaxed border-t border-sage-green/10 pt-4">
+                        Sim, possuímos convênio com o estacionamento ao lado da clínica para sua maior conveniência.
+                    </p>
+                </div>
+            </details>
+        </main>
+        <!-- CTA Section -->
+        <section class="mt-8 px-4 pb-12">
+            <div
+                class="bg-forest-green dark:bg-sage-green/10 rounded-2xl p-8 flex flex-col items-center text-center gap-6 shadow-xl max-w-3xl mx-auto">
+                <div class="flex flex-col gap-2">
+                    <h3 class="text-white dark:text-primary text-2xl font-bold">Ainda tem dúvidas?</h3>
+                    <p class="text-sage-green dark:text-slate-300 text-sm">Nossa equipe está pronta para te atender.</p>
+                </div>
+                <a class="w-full bg-primary text-forest-green h-14 flex items-center justify-center rounded-xl font-extrabold text-base tracking-wide hover:scale-[1.02] active:scale-95 transition-all gap-2 shadow-lg"
+                    href="#">
+                    <span class="material-symbols-outlined">chat</span>
+                    Falar no WhatsApp
+                </a>
+            </div>
+        </section>
+        <!-- Footer -->
+        <footer class="bg-white dark:bg-forest-green p-8 border-t border-sage-green/10 text-center flex flex-col gap-4">
+            <div class="flex justify-center gap-4 text-sage-green">
+                <span class="material-symbols-outlined">location_on</span>
+                <p class="text-xs font-medium">Curitiba, PR - Brasil</p>
+            </div>
+            <p class="text-slate-400 text-[10px] uppercase tracking-widest font-bold">© 2024 Clínica Estética &
+                Fisioterapia - Dra. Natália Carolaine
+            </p>
+        </footer>
+        <!-- Bottom Navigation Bar -->
+        <nav
+            class="md:hidden sticky bottom-0 z-50 flex border-t border-sage-green/10 bg-white/95 dark:bg-background-dark/95 backdrop-blur-sm px-4 pb-6 pt-3 safe-area-bottom">
+            <a class="flex flex-1 flex-col items-center gap-1 text-sage-green opacity-60" href="index.html">
+                <span class="material-symbols-outlined">home</span>
+                <p class="text-[10px] font-bold uppercase tracking-tighter">Início</p>
+            </a>
+            <a class="flex flex-1 flex-col items-center gap-1 text-sage-green opacity-60" href="tratamentos.html">
+                <span class="material-symbols-outlined">spa</span>
+                <p class="text-[10px] font-bold uppercase tracking-tighter">Tratamentos</p>
+            </a>
+            <a class="flex flex-1 flex-col items-center gap-1 text-forest-green dark:text-primary" href="faq.html">
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">help</span>
+                <p class="text-[10px] font-bold uppercase tracking-tighter">FAQ</p>
+            </a>
+            <a class="flex flex-1 flex-col items-center gap-1 text-sage-green opacity-60" href="sobre.html">
+                <span class="material-symbols-outlined">group</span>
+                <p class="text-[10px] font-bold uppercase tracking-tighter">Equipe</p>
+            </a>
+        </nav>
+    </div>
+</body>
+
+</html>

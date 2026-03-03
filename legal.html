@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#B5915F",
+                        "forest-green": "#2A1C11",
+                        "sage-green": "#8C6E46",
+                        "background-light": "#FAF8F5",
+                        "background-dark": "#2A1C11",
+                        "beige-light": "#F5F5DC",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <title>Clínica Dra. Natália Carolaine - Legais</title>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+    <!-- Main Container (iOS Phone Form Factor) -->
+    <div class="relative flex h-auto min-h-screen w-full flex-col bg-white dark:bg-background-dark overflow-x-hidden">
+        <!-- Header -->
+        <header
+            class="sticky top-0 z-50 flex items-center bg-white/80 dark:bg-background-dark/80 backdrop-blur-md p-4 border-b border-sage-green/10 justify-between">
+            <div class="flex items-center gap-3">
+                <a href="index.html"
+                    class="flex items-center justify-center p-2 rounded-full hover:bg-forest-green/5 dark:hover:bg-primary/10 text-forest-green dark:text-primary transition-colors"
+                    aria-label="Voltar para Home" title="Voltar para Home">
+                    <span class="material-symbols-outlined">arrow_back</span>
+                </a>
+                <div
+                    class="text-forest-green dark:text-primary flex size-10 items-center justify-center rounded-lg bg-primary/10">
+                    <span class="material-symbols-outlined">shield_person</span>
+                </div>
+                <h2 class="text-forest-green dark:text-slate-100 text-lg font-bold leading-tight tracking-tight">Clínica
+                    Dra. Natália Carolaine</h2>
+            </div>
+            <a class="flex items-center gap-1 px-4 py-2 bg-primary rounded-full text-forest-green text-sm font-bold transition-transform active:scale-95"
+                href="#">
+                <span class="material-symbols-outlined text-sm">chat</span>
+                WhatsApp
+            </a>
+        </header>
+        <!-- Hero Section -->
+        <section class="bg-beige-light dark:bg-forest-green/20 py-12 px-6 text-center border-b border-sage-green/10">
+            <div class="@container max-w-2xl mx-auto">
+                <h1 class="text-forest-green dark:text-primary text-4xl font-extrabold tracking-tight mb-3">
+                    Avisos Legais
+                </h1>
+                <p class="text-sage-green dark:text-slate-400 text-lg font-medium">
+                    Transparência e respeito com seus dados
+                </p>
+                <div class="mt-8 flex justify-center">
+                    <div class="w-16 h-1 bg-primary rounded-full opacity-50"></div>
+                </div>
+            </div>
+        </section>
+        <!-- Content Section -->
+        <main class="flex-1 max-w-2xl mx-auto px-6 py-10 space-y-12">
+            <!-- Section 1: Privacy Policy -->
+            <article class="space-y-4">
+                <div class="flex items-center gap-3 mb-2">
+                    <span class="material-symbols-outlined text-primary">policy</span>
+                    <h2 class="text-forest-green dark:text-slate-100 text-2xl font-bold">Política de Privacidade (LGPD)
+                    </h2>
+                </div>
+                <div class="prose prose-slate dark:prose-invert">
+                    <p class="text-sage-green dark:text-slate-300 leading-relaxed">
+                        Na <strong>Clínica Estética & Fisioterapia - Dra. Natália Carolaine</strong>, a sua privacidade
+                        é nossa prioridade. Em
+                        conformidade com a Lei Geral de Proteção de Dados (LGPD), informamos que coletamos apenas os
+                        dados estritamente necessários para a excelência do seu atendimento.
+                    </p>
+                    <ul class="space-y-3 mt-4">
+                        <li class="flex gap-3 text-sage-green dark:text-slate-300">
+                            <span class="material-symbols-outlined text-primary text-sm mt-1">check_circle</span>
+                            <span><strong>Identificação:</strong> Nome completo e WhatsApp para agendamentos e
+                                lembretes.</span>
+                        </li>
+                        <li class="flex gap-3 text-sage-green dark:text-slate-300">
+                            <span class="material-symbols-outlined text-primary text-sm mt-1">check_circle</span>
+                            <span><strong>Saúde:</strong> Informações de prontuário médico essenciais para terapias
+                                integrativas.</span>
+                        </li>
+                    </ul>
+                    <p
+                        class="text-sage-green dark:text-slate-300 leading-relaxed mt-4 p-4 bg-sage-green/5 rounded-lg border-l-4 border-primary italic">
+                        "Garantimos sigilo absoluto. Seus dados são armazenados em ambiente seguro e nunca são vendidos
+                        ou compartilhados com terceiros para fins comerciais."
+                    </p>
+                </div>
+            </article>
+            <!-- Section 2: Terms of Use -->
+            <article class="space-y-4">
+                <div class="flex items-center gap-3 mb-2">
+                    <span class="material-symbols-outlined text-primary">gavel</span>
+                    <h2 class="text-forest-green dark:text-slate-100 text-2xl font-bold">Termos de Uso e Agendamento
+                    </h2>
+                </div>
+                <div class="prose prose-slate dark:prose-invert">
+                    <p class="text-sage-green dark:text-slate-300 leading-relaxed">
+                        Ao utilizar nossos serviços, você concorda com nossas políticas operacionais de agendamento,
+                        desenhadas para garantir a melhor experiência a todos os nossos pacientes.
+                    </p>
+                    <div class="grid grid-cols-1 gap-4 mt-6">
+                        <div
+                            class="p-4 rounded-xl border border-sage-green/10 bg-white dark:bg-forest-green/40 shadow-sm">
+                            <h3 class="font-bold text-forest-green dark:text-slate-100 flex items-center gap-2 mb-2">
+                                <span class="material-symbols-outlined text-primary">event_busy</span>
+                                Cancelamentos
+                            </h3>
+                            <p class="text-sm text-sage-green dark:text-slate-400">
+                                Solicitamos aviso prévio de no mínimo <strong>24 horas</strong> para cancelamentos ou
+                                reagendamentos, permitindo que outros pacientes em lista de espera sejam atendidos.
+                            </p>
+                        </div>
+                        <div
+                            class="p-4 rounded-xl border border-sage-green/10 bg-white dark:bg-forest-green/40 shadow-sm">
+                            <h3 class="font-bold text-forest-green dark:text-slate-100 flex items-center gap-2 mb-2">
+                                <span class="material-symbols-outlined text-primary">schedule</span>
+                                Pontualidade
+                            </h3>
+                            <p class="text-sm text-sage-green dark:text-slate-400">
+                                Recomendamos chegar com 5 minutos de antecedência. Atrasos superiores a 15 minutos podem
+                                resultar no encurtamento da sessão ou necessidade de reagendamento.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <!-- Final Note -->
+            <div class="pt-8 text-center border-t border-sage-green/10">
+                <p class="text-xs text-sage-green/60 uppercase tracking-widest font-bold">
+                    Última atualização: Outubro 2023
+                </p>
+            </div>
+        </main>
+        <!-- Footer -->
+        <footer class="bg-forest-green text-white p-8 mt-10">
+            <div class="max-w-2xl mx-auto space-y-6">
+                <div class="flex flex-col items-center text-center space-y-4">
+                    <div class="text-primary flex size-12 items-center justify-center rounded-full bg-white/10">
+                        <span class="material-symbols-outlined text-3xl">medical_services</span>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold">Clínica Estética & Fisioterapia</h3>
+                        <p class="text-sage-green text-sm">Dra. Natália Carolaine</p>
+                    </div>
+                </div>
+                <div class="flex flex-col gap-3 text-sm text-sage-green/80 items-center">
+                    <p class="flex items-center gap-2">
+                        <span class="material-symbols-outlined text-sm">location_on</span>
+                        Rua Armando Della Bianca, 163 - Cajuru, Curitiba - PR
+                    </p>
+                    <p class="flex items-center gap-2">
+                        <span class="material-symbols-outlined text-sm">call</span>
+                        (41) 99935-8742
+                    </p>
+                </div>
+                <div class="pt-6 border-t border-white/5 text-center">
+                    <p class="text-[10px] text-sage-green/40">© 2024 Clínica Estética & Fisioterapia - Dra. Natália
+                        Carolaine. Todos os direitos reservados.</p>
+                </div>
+            </div>
+        </footer>
+        <!-- Bottom Navigation Bar -->
+        <nav
+            class="md:hidden sticky bottom-0 z-50 flex border-t border-sage-green/10 bg-white dark:bg-background-dark px-4 pb-6 pt-2 safe-area-bottom">
+            <a class="flex flex-1 flex-col items-center justify-center gap-1 text-sage-green hover:text-primary transition-colors"
+                href="index.html">
+                <div class="flex h-8 items-center justify-center">
+                    <span class="material-symbols-outlined">home</span>
+                </div>
+                <p class="text-[10px] font-bold leading-normal tracking-wide">Início</p>
+            </a>
+            <a class="flex flex-1 flex-col items-center justify-center gap-1 text-sage-green hover:text-primary transition-colors"
+                href="tratamentos.html">
+                <div class="flex h-8 items-center justify-center">
+                    <span class="material-symbols-outlined">spa</span>
+                </div>
+                <p class="text-[10px] font-bold leading-normal tracking-wide">Tratamentos</p>
+            </a>
+            <a class="flex flex-1 flex-col items-center justify-center gap-1 text-sage-green hover:text-primary transition-colors"
+                href="faq.html">
+                <div class="flex h-8 items-center justify-center">
+                    <span class="material-symbols-outlined">help</span>
+                </div>
+                <p class="text-[10px] font-bold leading-normal tracking-wide">FAQ</p>
+            </a>
+            <a class="flex flex-1 flex-col items-center justify-center gap-1 text-forest-green dark:text-primary"
+                href="legal.html">
+                <div class="flex h-8 items-center justify-center">
+                    <span class="material-symbols-outlined"
+                        style="font-variation-settings: 'FILL' 1">verified_user</span>
+                </div>
+                <p class="text-[10px] font-bold leading-normal tracking-wide">Legais</p>
+            </a>
+        </nav>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Clínica Dra. Natália Carolaine</title>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#B5915F", // Gold/Beige
+                        "primary-dark": "#8C6E46", // Darker Gold/Brown
+                        "secondary": "#5C3A21", // Dark Brown
+                        "accent-gold": "#D4AF37",
+                        "background-light": "#FAF8F5", // Off-white/Beige
+                        "background-dark": "#2A1C11", // Dark Brown background
+                        "soft-green": "#F2EBE1", // Very soft beige
+                        "beige": "#F5F5DC",
+                        "sage-light": "#E8DCC4", // Light beige
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-100 font-display selection:bg-primary/30">
+    <header class="sticky top-0 z-50 w-full border-b border-primary/10 glass-nav">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex items-center gap-2">
+                    <div class="size-8 text-primary">
+                        <span class="material-symbols-outlined text-4xl">spa</span>
+                    </div>
+                    <h2 class="text-slate-900 dark:text-white text-xl font-bold tracking-tight">Clínica Dra. Natália
+                        Carolaine</h2>
+                </div>
+                <nav class="hidden md:flex items-center gap-8">
+                    <a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary font-medium transition-colors"
+                        href="index.html">Home</a>
+                    <a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary font-medium transition-colors"
+                        href="tratamentos.html">Tratamentos</a>
+                    <a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary font-medium transition-colors"
+                        href="sobre.html">Equipe</a>
+                    <a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary font-medium transition-colors"
+                        href="faq.html">FAQ</a>
+                    <a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary font-medium transition-colors"
+                        href="legal.html">Legais</a>
+                </nav>
+                <button
+                    class="hidden md:flex items-center gap-2 bg-primary hover:bg-primary-dark text-white font-bold py-2.5 px-6 rounded-full transition-all shadow-md hover:shadow-lg">
+                    <span class="material-symbols-outlined text-[20px]">chat</span>
+                    <span>Agendar WhatsApp</span>
+                </button>
+                <button id="mobile-menu-btn"
+                    class="md:hidden p-2 text-slate-600 hover:text-slate-900 focus:outline-none">
+                    <span class="material-symbols-outlined text-3xl">menu</span>
+                </button>
+            </div>
+            <!-- Mobile Menu Dropdown -->
+            <nav id="mobile-menu"
+                class="hidden md:hidden flex flex-col gap-4 py-4 px-2 mt-2 border-t border-slate-100 dark:border-slate-800">
+                <a class="text-slate-600 dark:text-slate-300 hover:text-primary font-medium" href="index.html">Home</a>
+                <a class="text-slate-600 dark:text-slate-300 hover:text-primary font-medium"
+                    href="tratamentos.html">Tratamentos</a>
+                <a class="text-slate-600 dark:text-slate-300 hover:text-primary font-medium"
+                    href="sobre.html">Equipe</a>
+                <a class="text-slate-600 dark:text-slate-300 hover:text-primary font-medium" href="faq.html">FAQ</a>
+                <a class="text-slate-600 dark:text-slate-300 hover:text-primary font-medium"
+                    href="legal.html">Legais</a>
+                <button
+                    class="w-full flex items-center justify-center gap-2 bg-primary hover:bg-primary-dark text-white font-bold py-2.5 px-6 rounded-full transition-all mt-2 shadow-md">
+                    <span class="material-symbols-outlined text-[20px]">chat</span>
+                    <span>Agendar WhatsApp</span>
+                </button>
+            </nav>
+        </div>
+    </header>
+    <main class="flex-grow">
+        <section class="relative pt-12 pb-20 lg:pt-24 lg:pb-32 overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div class="flex flex-col gap-6 text-center lg:text-left">
+                        <div
+                            class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary-dark dark:text-primary w-fit mx-auto lg:mx-0 border border-primary/20">
+                            <span class="material-symbols-outlined text-sm">verified</span>
+                            <span class="text-sm font-bold uppercase tracking-wide">Estética & Fisioterapia</span>
+                        </div>
+                        <h1 class="text-4xl lg:text-6xl font-black text-slate-900 dark:text-white leading-tight">
+                            Sua Beleza e <span
+                                class="text-transparent bg-clip-text bg-gradient-to-r from-primary-dark to-primary">Bem-estar</span>
+                            em Boas Mãos
+                        </h1>
+                        <p class="text-lg text-slate-600 dark:text-slate-300 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                            Tratamentos estéticos e fisioterapêuticos personalizados para realçar sua beleza natural e
+                            promover seu bem-estar.
+                        </p>
+                        <div class="flex flex-wrap justify-center lg:justify-start gap-4 mt-4">
+                            <button
+                                class="flex items-center gap-2 bg-primary hover:bg-primary-dark text-white font-bold py-4 px-8 rounded-xl shadow-lg shadow-primary/20 transition-all hover:-translate-y-1">
+                                <span class="material-symbols-outlined">calendar_month</span>
+                                Agendar pelo WhatsApp
+                            </button>
+                            <a class="flex items-center gap-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-primary text-slate-900 dark:text-white font-bold py-4 px-8 rounded-xl transition-all hover:bg-soft-green dark:hover:bg-slate-700"
+                                href="#services">
+                                Conheça nossos tratamentos
+                            </a>
+                        </div>
+                    </div>
+                    <div
+                        class="relative lg:h-[600px] w-full rounded-2xl overflow-hidden shadow-2xl ring-1 ring-slate-900/5">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent z-10"></div>
+                        <div class="w-full h-full bg-cover bg-center"
+                            data-alt="Interior de clínica calma com plantas e luz natural"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBhTBmUC4NG4wogk93JcWwwAl2MCNm6ouPNrfKSZIL31naAvvpS1xwLPu0uNmTfU3VGUtonluU94v6D9ecEbITtMzol07ms8pJQCZ__617-Y8H1OJ0efEbE5R8s2HsPcnRh6kevwSXVXpBedueBNDV8qMmSlldINl9rr2dR0fO81dtOgmtvuHgOvGgzEnB-Xs7CENKzRWviPjzZgeJyqj1KKMUmWCCWfOKlISiYIzp-m9C7hXor87yvKu5pG2evqgaBfPPgb__WsVo5");'>
+                        </div>
+                        <div
+                            class="absolute bottom-6 left-6 z-20 bg-white/95 backdrop-blur px-4 py-3 rounded-xl shadow-lg flex items-center gap-3 max-w-xs border border-slate-100">
+                            <div class="p-2 bg-soft-green rounded-full text-primary-dark">
+                                <span class="material-symbols-outlined">stars</span>
+                            </div>
+                            <div>
+                                <p class="text-xs text-slate-500 font-bold uppercase">Avaliação Google</p>
+                                <div class="flex items-center gap-1">
+                                    <span class="text-slate-900 font-bold">5,0 (1)</span>
+                                    <div class="flex text-yellow-500 text-sm">
+                                        <span class="material-symbols-outlined text-[16px] fill-current">star</span>
+                                        <span class="material-symbols-outlined text-[16px] fill-current">star</span>
+                                        <span class="material-symbols-outlined text-[16px] fill-current">star</span>
+                                        <span class="material-symbols-outlined text-[16px] fill-current">star</span>
+                                        <span class="material-symbols-outlined text-[16px] fill-current">star</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-20 bg-white dark:bg-slate-800/50" id="about">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col lg:flex-row gap-16 items-center">
+                    <div class="lg:w-1/2 relative">
+                        <div
+                            class="aspect-square rounded-full overflow-hidden border-[12px] border-soft-green shadow-xl max-w-md mx-auto relative z-10">
+                            <img alt="Equipe feminina sorrindo em ambiente de saúde" class="w-full h-full object-cover"
+                                data-alt="Equipe feminina sorrindo em ambiente de saúde"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOR84omQSVMXXFu31rUZ38JiLVwJSlUGVXJBEc2AAn6_xV9bdhcE7pVdUm5NAHcUVkL7Yp9y88u3gIHtCM7vxWCS4TELq80UGtHr6b3lZyrgRkAM05U3UqAX5eo449EFidcawVu22tniSo10di9NKGalXf1EmHE0GbYC3SsPkVVuY2AdliwUa9siLPu1YniDZTR1SXIvgXcstaxivn_bRIXd7XCfJqa4GyZezC8Td5oaXeNHV9U2Yo51U3WNpQRq4aP94VEqWHYGJb" />
+                        </div>
+                        <div
+                            class="absolute -bottom-4 -right-4 lg:right-10 bg-accent-gold text-white p-6 rounded-2xl shadow-lg z-20 max-w-[200px]">
+                            <span class="material-symbols-outlined text-4xl mb-2">diversity_1</span>
+                            <p class="font-bold text-sm">Espaço seguro e inclusivo para todos.</p>
+                        </div>
+                    </div>
+                    <div class="lg:w-1/2 flex flex-col gap-6">
+                        <h2 class="text-3xl lg:text-4xl font-bold text-slate-900 dark:text-white">Sobre Nós</h2>
+                        <div class="w-20 h-1.5 bg-primary rounded-full"></div>
+                        <p class="text-slate-600 dark:text-slate-300 text-lg leading-relaxed">
+                            Somos uma clínica especializada em <strong>Estética e Fisioterapia</strong>, dedicada a
+                            oferecer um ambiente
+                            seguro, acolhedor e profissional, com foco em realçar a sua beleza natural e promover
+                            bem-estar integral.
+                        </p>
+                        <p class="text-slate-600 dark:text-slate-300 text-lg leading-relaxed">
+                            Nossa missão é unir tecnologia de ponta, técnicas avançadas e um atendimento altamente
+                            personalizado
+                            para proporcionar resultados incríveis que elevam sua autoestima e qualidade de vida.
+                            Acreditamos no cuidado cuidadoso e humanizado de cada paciente.
+                        </p>
+                        <ul class="grid sm:grid-cols-2 gap-4 mt-4">
+                            <li class="flex items-center gap-3 text-slate-700 dark:text-slate-200 font-medium">
+                                <span class="material-symbols-outlined text-primary">check_circle</span> Atendimento
+                                Personalizado
+                            </li>
+                            <li class="flex items-center gap-3 text-slate-700 dark:text-slate-200 font-medium">
+                                <span class="material-symbols-outlined text-primary">check_circle</span> Profissionais
+                                Especializados
+                            </li>
+                            <li class="flex items-center gap-3 text-slate-700 dark:text-slate-200 font-medium">
+                                <span class="material-symbols-outlined text-primary">check_circle</span> Tecnologia
+                                Avançada
+                            </li>
+                            <li class="flex items-center gap-3 text-slate-700 dark:text-slate-200 font-medium">
+                                <span class="material-symbols-outlined text-primary">check_circle</span> Resultados
+                                Naturais
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-20 bg-background-light dark:bg-background-dark" id="services">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <h2 class="text-3xl lg:text-4xl font-bold text-slate-900 dark:text-white mb-4">Nossos Tratamentos
+                    </h2>
+                    <p class="text-slate-600 dark:text-slate-400 text-lg">
+                        Terapias personalizadas para restaurar seu equilíbrio físico, emocional e energético.
+                    </p>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Service 1 -->
+                    <div
+                        class="bg-white dark:bg-slate-800 rounded-2xl p-8 shadow-sm hover:shadow-xl transition-all group border border-slate-100 dark:border-slate-700">
+                        <div
+                            class="w-14 h-14 bg-soft-green dark:bg-primary-dark/30 rounded-xl flex items-center justify-center text-primary-dark dark:text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-all">
+                            <span class="material-symbols-outlined text-3xl">face_retouching_natural</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">Botox</h3>
+                        <p class="text-slate-600 dark:text-slate-400 mb-6 min-h-[48px]">Suavização de rugas e linhas de
+                            expressão para um rosto mais jovem e descansado.</p>
+                        <button
+                            class="w-full py-3 px-4 rounded-lg border border-primary text-primary-dark dark:text-primary font-bold hover:bg-primary hover:text-white transition-colors">Agendar
+                            Sessão</button>
+                    </div>
+                    <!-- Service 2 -->
+                    <div
+                        class="bg-white dark:bg-slate-800 rounded-2xl p-8 shadow-sm hover:shadow-xl transition-all group border border-slate-100 dark:border-slate-700">
+                        <div
+                            class="w-14 h-14 bg-soft-green dark:bg-primary-dark/30 rounded-xl flex items-center justify-center text-primary-dark dark:text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-all">
+                            <span class="material-symbols-outlined text-3xl">water_drop</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">Skinbooster</h3>
+                        <p class="text-slate-600 dark:text-slate-400 mb-6 min-h-[48px]">Hidratação profunda da pele de
+                            dentro para fora, melhorando a elasticidade e o brilho.</p>
+                        <button
+                            class="w-full py-3 px-4 rounded-lg border border-primary text-primary-dark dark:text-primary font-bold hover:bg-primary hover:text-white transition-colors">Agendar
+                            Sessão</button>
+                    </div>
+                    <!-- Service 3 -->
+                    <div
+                        class="bg-white dark:bg-slate-800 rounded-2xl p-8 shadow-sm hover:shadow-xl transition-all group border border-slate-100 dark:border-slate-700">
+                        <div
+                            class="w-14 h-14 bg-soft-green dark:bg-primary-dark/30 rounded-xl flex items-center justify-center text-primary-dark dark:text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-all">
+                            <span class="material-symbols-outlined text-3xl">clean_hands</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">Peeling Facial</h3>
+                        <p class="text-slate-600 dark:text-slate-400 mb-6 min-h-[48px]">Renovação celular que trata
+                            manchas, acne e melhora a textura da pele.</p>
+                        <button
+                            class="w-full py-3 px-4 rounded-lg border border-primary text-primary-dark dark:text-primary font-bold hover:bg-primary hover:text-white transition-colors">Agendar
+                            Sessão</button>
+                    </div>
+                    <!-- Service 4 -->
+                    <div
+                        class="bg-white dark:bg-slate-800 rounded-2xl p-8 shadow-sm hover:shadow-xl transition-all group border border-slate-100 dark:border-slate-700">
+                        <div
+                            class="w-14 h-14 bg-soft-green dark:bg-primary-dark/30 rounded-xl flex items-center justify-center text-primary-dark dark:text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-all">
+                            <span class="material-symbols-outlined text-3xl">spa</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">Limpeza de Pele</h3>
+                        <p class="text-slate-600 dark:text-slate-400 mb-6 min-h-[48px]">Remoção de impurezas e cravos,
+                            promovendo uma pele limpa e saudável.</p>
+                        <button
+                            class="w-full py-3 px-4 rounded-lg border border-primary text-primary-dark dark:text-primary font-bold hover:bg-primary hover:text-white transition-colors">Agendar
+                            Sessão</button>
+                    </div>
+                    <!-- Service 5 -->
+                    <div
+                        class="bg-white dark:bg-slate-800 rounded-2xl p-8 shadow-sm hover:shadow-xl transition-all group border border-slate-100 dark:border-slate-700">
+                        <div
+                            class="w-14 h-14 bg-soft-green dark:bg-primary-dark/30 rounded-xl flex items-center justify-center text-primary-dark dark:text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-all">
+                            <span class="material-symbols-outlined text-3xl">mood</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">Hydra Lips Gloss</h3>
+                        <p class="text-slate-600 dark:text-slate-400 mb-6 min-h-[48px]">Hidratação e revitalização dos
+                            lábios, devolvendo o contorno e a cor natural.</p>
+                        <button
+                            class="w-full py-3 px-4 rounded-lg border border-primary text-primary-dark dark:text-primary font-bold hover:bg-primary hover:text-white transition-colors">Agendar
+                            Sessão</button>
+                    </div>
+                    <!-- Service 6 -->
+                    <div
+                        class="bg-white dark:bg-slate-800 rounded-2xl p-8 shadow-sm hover:shadow-xl transition-all group border border-slate-100 dark:border-slate-700">
+                        <div
+                            class="w-14 h-14 bg-soft-green dark:bg-primary-dark/30 rounded-xl flex items-center justify-center text-primary-dark dark:text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-all">
+                            <span class="material-symbols-outlined text-3xl">volunteer_activism</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">Microagulhamento</h3>
+                        <p class="text-slate-600 dark:text-slate-400 mb-6 min-h-[48px]">Estimulação de colágeno para
+                            tratar cicatrizes de acne, flacidez e manchas.</p>
+                        <button
+                            class="w-full py-3 px-4 rounded-lg border border-primary text-primary-dark dark:text-primary font-bold hover:bg-primary hover:text-white transition-colors">Agendar
+                            Sessão</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-16 bg-soft-green/50 border-y border-primary/5">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                    <div class="flex flex-col items-center gap-4">
+                        <div
+                            class="w-16 h-16 bg-white dark:bg-slate-800 rounded-full shadow-md flex items-center justify-center text-primary">
+                            <span class="material-symbols-outlined text-3xl">volunteer_activism</span>
+                        </div>
+                        <h4 class="font-bold text-slate-900 dark:text-white">Atendimento Humanizado</h4>
+                    </div>
+                    <div class="flex flex-col items-center gap-4">
+                        <div
+                            class="w-16 h-16 bg-white dark:bg-slate-800 rounded-full shadow-md flex items-center justify-center text-primary">
+                            <span class="material-symbols-outlined text-3xl">potted_plant</span>
+                        </div>
+                        <h4 class="font-bold text-slate-900 dark:text-white">Ambiente Acolhedor</h4>
+                    </div>
+                    <div class="flex flex-col items-center gap-4">
+                        <div
+                            class="w-16 h-16 bg-white dark:bg-slate-800 rounded-full shadow-md flex items-center justify-center text-primary">
+                            <span class="material-symbols-outlined text-3xl">science</span>
+                        </div>
+                        <h4 class="font-bold text-slate-900 dark:text-white">Tecnologia de Ponta</h4>
+                    </div>
+                    <div class="flex flex-col items-center gap-4">
+                        <div
+                            class="w-16 h-16 bg-white dark:bg-slate-800 rounded-full shadow-md flex items-center justify-center text-primary">
+                            <span class="material-symbols-outlined text-3xl">school</span>
+                        </div>
+                        <h4 class="font-bold text-slate-900 dark:text-white">Profissionais Qualificadas</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-20 bg-white dark:bg-slate-900" id="reviews">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+                    <div>
+                        <h2 class="text-3xl lg:text-4xl font-bold text-slate-900 dark:text-white mb-2">O que dizem
+                            nossos pacientes</h2>
+                        <div class="flex items-center gap-2">
+                            <span class="text-2xl font-bold text-slate-900 dark:text-white">5.0</span>
+                            <div class="flex text-yellow-500">
+                                <span class="material-symbols-outlined fill-current">star</span>
+                                <span class="material-symbols-outlined fill-current">star</span>
+                                <span class="material-symbols-outlined fill-current">star</span>
+                                <span class="material-symbols-outlined fill-current">star</span>
+                                <span class="material-symbols-outlined fill-current">star</span>
+                            </div>
+                            <span class="text-slate-500 text-sm">(57 avaliações no Google)</span>
+                        </div>
+                    </div>
+                    <a class="text-primary font-bold hover:underline hover:text-primary-dark" href="#">Ver todas as
+                        avaliações →</a>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-background-light dark:bg-slate-800 p-8 rounded-2xl relative">
+                        <span
+                            class="material-symbols-outlined text-6xl text-primary/10 absolute top-4 right-4">format_quote</span>
+                        <div class="flex text-yellow-500 mb-4 text-sm">
+                            <span class="material-symbols-outlined fill-current">star</span>
+                            <span class="material-symbols-outlined fill-current">star</span>
+                            <span class="material-symbols-outlined fill-current">star</span>
+                            <span class="material-symbols-outlined fill-current">star</span>
+                            <span class="material-symbols-outlined fill-current">star</span>
+                        </div>
+                        <p class="text-slate-600 dark:text-slate-300 mb-6 italic">"A melhor clínica que já visitei em
+                            Curitiba. O atendimento é incrível, me senti super acolhida desde a recepção. A acupuntura
+                            mudou minha vida!"</p>
+                        <div class="flex items-center gap-3">
+                            <div
+                                class="w-10 h-10 rounded-full bg-slate-200 flex items-center justify-center font-bold text-slate-600">
+                                M</div>
+                            <div>
+                                <p class="font-bold text-slate-900 dark:text-white text-sm">Maria Silva</p>
+                                <p class="text-xs text-slate-500">Paciente há 2 anos</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-background-light dark:bg-slate-800 p-8 rounded-2xl relative">
+                        <span
+                            class="material-symbols-outlined text-6xl text-primary/10 absolute top-4 right-4">format_quote</span>
+                        <div class="flex text-yellow-500 mb-4 text-sm">
+                            <span class="material-symbols-outlined fill-current">star</span>
+                            <span class="material-symbols-outlined fill-current">star</span>
+                            <span class="material-symbols-outlined fill-current">star</span>
+                            <span class="material-symbols-outlined fill-current">star</span>
+                            <span class="material-symbols-outlined fill-current">star</span>
+                        </div>
+                        <p class="text-slate-600 dark:text-slate-300 mb-6 italic">"Fiz minha primeira sessão de botox e
+                            o resultado ficou super natural, exatamente como eu queria. Excelente profissional, muito
+                            atenciosa e cuidadosa."</p>
+                        <div class="flex items-center gap-3">
+                            <div
+                                class="w-10 h-10 rounded-full bg-slate-200 flex items-center justify-center font-bold text-slate-600">
+                                L</div>
+                            <div>
+                                <p class="font-bold text-slate-900 dark:text-white text-sm">Luca M.</p>
+                                <p class="text-xs text-slate-500">Paciente há 6 meses</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-background-light dark:bg-slate-800 p-8 rounded-2xl relative">
+                        <span
+                            class="material-symbols-outlined text-6xl text-primary/10 absolute top-4 right-4">format_quote</span>
+                        <div class="flex text-yellow-500 mb-4 text-sm">
+                            <span class="material-symbols-outlined fill-current">star</span>
+                            <span class="material-symbols-outlined fill-current">star</span>
+                            <span class="material-symbols-outlined fill-current">star</span>
+                            <span class="material-symbols-outlined fill-current">star</span>
+                            <span class="material-symbols-outlined fill-current">star</span>
+                        </div>
+                        <p class="text-slate-600 dark:text-slate-300 mb-6 italic">"Profissionais extremamente
+                            qualificadas. Fiz tratamento com florais e biomagnetismo e os resultados foram
+                            surpreendentes. Gratidão!"</p>
+                        <div class="flex items-center gap-3">
+                            <div
+                                class="w-10 h-10 rounded-full bg-slate-200 flex items-center justify-center font-bold text-slate-600">
+                                A</div>
+                            <div>
+                                <p class="font-bold text-slate-900 dark:text-white text-sm">Ana Costa</p>
+                                <p class="text-xs text-slate-500">Paciente há 1 ano</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer class="bg-slate-900 text-white pt-20 pb-10" id="contact">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid lg:grid-cols-2 gap-12 mb-16">
+                    <div>
+                        <div class="flex items-center gap-2 mb-8">
+                            <div class="size-8 text-primary">
+                                <span class="material-symbols-outlined text-4xl">spa</span>
+                            </div>
+                            <h2 class="text-white text-2xl font-bold tracking-tight">Clínica Dra. Natália Carolaine</h2>
+                        </div>
+                        <p class="text-slate-400 max-w-sm mb-8">
+                            Clínica Estética & Fisioterapia focada em realçar sua beleza natural e promover seu
+                            bem-estar.
+                        </p>
+                        <div class="flex flex-col gap-4">
+                            <div class="flex items-start gap-4">
+                                <span class="material-symbols-outlined text-primary mt-1">location_on</span>
+                                <div>
+                                    <h4 class="font-bold text-white">Endereço</h4>
+                                    <p class="text-slate-400">Rua Armando Della Bianca, 163 - Cajuru, Curitiba - PR,
+                                        82930-370<br />GQPV+XQ</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="material-symbols-outlined text-primary mt-1">call</span>
+                                <div>
+                                    <h4 class="font-bold text-white">Telefone / WhatsApp</h4>
+                                    <p class="text-slate-400">(41) 99935-8742</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="material-symbols-outlined text-primary mt-1">schedule</span>
+                                <div>
+                                    <h4 class="font-bold text-white">Horário de Atendimento</h4>
+                                    <p class="text-slate-400">Aberto · Fecha 18:00</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="h-[300px] w-full rounded-2xl overflow-hidden shadow-2xl bg-slate-800">
+                        <div class="w-full h-full bg-cover bg-center grayscale opacity-80 hover:grayscale-0 transition-all duration-500"
+                            data-alt="Mapa da localização da clínica em Curitiba" data-location="Curitiba"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC_WBISmSU-vrA6sM_hONSUQs_KO8J3gSWYLCOF_540UPv5JorFuG8WLlABwmLJGu1ZJdK5TvUMr3ZCn8XI-95kLrVNMtCDBzfojhJQKvOrcH2mddugmkJcBSmSMscOu74zDlrLlz6OgvXwkdJ1d-YMgvC1o5i11LJoJ1d50DYsBfMRawv59RQ-zioiHIwDuMo2utdv6oEurZT2L-PQ_dy4Jpr7l_wcOnVeLqYg_-mJuS1GhtTVZzTS93Q9DD1uo1ZPMZX-1NgB6_gQ");'>
+                            <div class="w-full h-full flex items-center justify-center bg-black/40">
+                                <button
+                                    class="bg-white text-slate-900 px-4 py-2 rounded-lg font-bold shadow-lg flex items-center gap-2 hover:scale-105 transition-transform">
+                                    <span class="material-symbols-outlined text-primary">map</span> Ver no Google Maps
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                    <p class="text-slate-500 text-sm text-center md:text-left">
+                        © 2024 Clínica Estética & Fisioterapia - Dra. Natália Carolaine. Todos os direitos reservados.
+                    </p>
+                    <div class="flex gap-6">
+                        <a class="text-slate-500 hover:text-primary transition-colors" href="#">Instagram</a>
+                        <a class="text-slate-500 hover:text-primary transition-colors" href="#">Facebook</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </main>
+    <a aria-label="Fale conosco no WhatsApp"
+        class="fixed bottom-6 right-6 z-50 bg-[#4A7C59] hover:bg-[#365c42] text-white w-14 h-14 rounded-full shadow-lg flex items-center justify-center transition-all hover:scale-110 focus:outline-none focus:ring-4 focus:ring-[#4A7C59]/50 animate-bounce"
+        href="#">
+        <span class="material-symbols-outlined text-3xl">chat</span>
+    </a>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const btn = document.getElementById('mobile-menu-btn');
+            const menu = document.getElementById('mobile-menu');
+            if (btn && menu) {
+                btn.addEventListener('click', () => {
+                    menu.classList.toggle('hidden');
+                    const icon = btn.querySelector('span');
+                    if (menu.classList.contains('hidden')) {
+                        icon.textContent = 'menu';
+                    } else {
+                        icon.textContent = 'close';
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>

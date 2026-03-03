@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#B5915F",
+                        "forest": "#2A1C11",
+                        "sage": "#8C6E46",
+                        "beige-light": "#FAF8F5",
+                        "beige-warm": "#F5F5DC",
+                        "background-light": "#FAF8F5",
+                        "background-dark": "#2A1C11",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <title>Clínica Dra. Natália Carolaine - Tratamentos</title>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+
+        input,
+        select {
+            @apply bg-white border-sage/20 focus:border-sage focus:ring-sage rounded-xl;
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+    <header
+        class="sticky top-0 z-50 flex items-center bg-white/90 dark:bg-background-dark/90 backdrop-blur-md px-4 py-3 justify-between border-b border-sage/10">
+        <a href="index.html"
+            class="text-forest dark:text-primary flex size-10 items-center justify-center rounded-full hover:bg-forest/5 dark:hover:bg-primary/10 transition-colors shrink-0"
+            aria-label="Voltar para Home" title="Voltar para Home">
+            <span class="material-symbols-outlined text-3xl">arrow_back</span>
+        </a>
+        <h2
+            class="text-forest dark:text-slate-100 text-xl font-extrabold leading-tight tracking-tight flex-1 text-center">
+            Clínica Dra. Natália Carolaine</h2>
+        <div class="flex items-center justify-end">
+            <a class="bg-forest text-white px-3 py-2 rounded-lg text-xs font-bold flex items-center gap-1" href="#">
+                <span class="material-symbols-outlined text-sm">chat</span>
+                WhatsApp
+            </a>
+        </div>
+    </header>
+    <section
+        class="relative overflow-hidden bg-beige-warm dark:bg-background-dark px-6 py-16 flex flex-col items-center text-center">
+        <div
+            class="absolute top-0 left-0 w-32 h-32 bg-primary/10 rounded-full -translate-x-1/2 -translate-y-1/2 blur-3xl">
+        </div>
+        <div
+            class="absolute bottom-0 right-0 w-48 h-48 bg-sage/10 rounded-full translate-x-1/4 translate-y-1/4 blur-3xl">
+        </div>
+        <h1 class="text-forest dark:text-primary text-4xl font-extrabold tracking-tight mb-4">
+            Tratamentos Estéticos
+        </h1>
+        <p class="text-sage dark:text-slate-300 text-lg leading-relaxed max-w-md">
+            Procedimentos estéticos e fisioterapêuticos personalizados para realçar sua beleza natural e bem-estar.
+        </p>
+    </section>
+    <main class="space-y-12 pb-12 max-w-5xl mx-auto md:px-8 lg:px-12">
+        <!-- 1. Botox -->
+        <section class="px-4 pt-8">
+            <div
+                class="bg-white dark:bg-background-dark/50 rounded-xl overflow-hidden shadow-sm border border-sage/5 md:flex md:items-stretch group hover:shadow-md transition-shadow">
+                <div class="aspect-[16/10] md:aspect-square w-full md:w-1/2 bg-cover bg-center"
+                    data-alt="Person receiving botox treatment"
+                    style="background-image: url('https://images.unsplash.com/photo-1611558709798-e009c8fd7706?auto=format&fit=crop&w=800&q=80');">
+                </div>
+                <div class="p-6 md:p-10 lg:p-12 md:w-1/2 flex flex-col justify-center">
+                    <h3 class="text-forest dark:text-primary text-2xl md:text-3xl font-bold mb-3 md:mb-5">Botox</h3>
+                    <p class="text-slate-600 dark:text-slate-400 mb-6 leading-relaxed">
+                        Toxina botulínica para suavizar rugas e linhas de expressão de forma segura e duradoura.
+                        Revitalize seu rosto e previna os sinais de envelhecimento natural.
+                    </p>
+                    <button
+                        class="w-full bg-sage text-white font-bold py-3 px-6 rounded-xl flex items-center justify-center gap-2 hover:bg-sage/90 transition-colors">
+                        <span class="material-symbols-outlined">calendar_today</span> Agendar Avaliação
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Skinbooster -->
+        <section class="px-4">
+            <div
+                class="bg-sage/5 dark:bg-background-dark/50 rounded-xl overflow-hidden shadow-sm border border-sage/5 flex flex-col md:flex-row-reverse group hover:shadow-md transition-shadow">
+                <div class="aspect-[16/10] md:aspect-square w-full md:w-1/2 bg-cover bg-center"
+                    data-alt="Skinbooster treatment"
+                    style="background-image: url('https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=800&q=80');">
+                </div>
+                <div class="p-6 md:p-10 lg:p-12 md:w-1/2 flex flex-col justify-center">
+                    <h3 class="text-forest dark:text-primary text-2xl md:text-3xl font-bold mb-3 md:mb-5">Skinbooster
+                    </h3>
+                    <p class="text-slate-600 dark:text-slate-400 mb-6 leading-relaxed">
+                        Hidratação injetável profunda. Devolve o brilho, a elasticidade e o viço natural para a pele do
+                        seu rosto, pescoço ou mãos, revitalizando a pele de dentro para fora.
+                    </p>
+                    <button
+                        class="w-full bg-sage text-white font-bold py-3 px-6 rounded-xl flex items-center justify-center gap-2 hover:bg-sage/90 transition-colors">
+                        <span class="material-symbols-outlined">water_drop</span> Agendar Sessão
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Peeling Facial -->
+        <section class="px-4">
+            <div
+                class="bg-white dark:bg-background-dark/50 rounded-xl overflow-hidden shadow-sm border border-sage/5 md:flex md:items-stretch group hover:shadow-md transition-shadow">
+                <div class="aspect-[16/10] md:aspect-square w-full md:w-1/2 bg-cover bg-center"
+                    data-alt="Peeling facial process"
+                    style="background-image: url('https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80');">
+                </div>
+                <div class="p-6 md:p-10 lg:p-12 md:w-1/2 flex flex-col justify-center">
+                    <h3 class="text-forest dark:text-primary text-2xl md:text-3xl font-bold mb-3 md:mb-5">Peeling Facial
+                    </h3>
+                    <p class="text-slate-600 dark:text-slate-400 mb-6 leading-relaxed">
+                        Tratamento focado na renovação celular, que ajuda a clarear manchas, atenuar cicatrizes de acne
+                        e melhorar drasticamente a textura e luminosidade da pele.
+                    </p>
+                    <button
+                        class="w-full bg-sage text-white font-bold py-3 px-6 rounded-xl flex items-center justify-center gap-2 hover:bg-sage/90 transition-colors">
+                        <span class="material-symbols-outlined">clean_hands</span> Agendar Peeling
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Limpeza de Pele -->
+        <section class="px-4">
+            <div
+                class="bg-sage/5 dark:bg-background-dark/50 rounded-xl overflow-hidden shadow-sm border border-sage/5 flex flex-col md:flex-row-reverse group hover:shadow-md transition-shadow">
+                <div class="aspect-[16/10] md:aspect-square w-full md:w-1/2 bg-cover bg-center"
+                    data-alt="Facial cleansing treatment"
+                    style="background-image: url('https://images.unsplash.com/photo-1560750588-73207b1ef5b8?auto=format&fit=crop&w=800&q=80');">
+                </div>
+                <div class="p-6 md:p-10 lg:p-12 md:w-1/2 flex flex-col justify-center">
+                    <h3 class="text-forest dark:text-primary text-2xl md:text-3xl font-bold mb-3 md:mb-5">Limpeza de
+                        Pele</h3>
+                    <p class="text-slate-600 dark:text-slate-400 mb-6 leading-relaxed">
+                        Remoção profunda de cravos, miliuns e impurezas, além da desobstrução dos poros. Prepara a pele
+                        para receber ativos e a mantém saudável, equilibrada e macia.
+                    </p>
+                    <button
+                        class="w-full bg-sage text-white font-bold py-3 px-6 rounded-xl flex items-center justify-center gap-2 hover:bg-sage/90 transition-colors">
+                        <span class="material-symbols-outlined">face</span> Agendar Limpeza
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Hydra Lips Gloss -->
+        <section class="px-4">
+            <div
+                class="bg-white dark:bg-background-dark/50 rounded-xl overflow-hidden shadow-sm border border-sage/5 md:flex md:items-stretch group hover:shadow-md transition-shadow">
+                <div class="aspect-[16/10] md:aspect-square w-full md:w-1/2 bg-cover bg-center"
+                    data-alt="Lip treatments"
+                    style="background-image: url('https://images.unsplash.com/photo-1599305090598-fe179d501227?auto=format&fit=crop&w=800&q=80');">
+                </div>
+                <div class="p-6 md:p-10 lg:p-12 md:w-1/2 flex flex-col justify-center">
+                    <h3 class="text-forest dark:text-primary text-2xl md:text-3xl font-bold mb-3 md:mb-5">Hydra Lips
+                        Gloss</h3>
+                    <p class="text-slate-600 dark:text-slate-400 mb-6 leading-relaxed">
+                        Procedimento voltado para a hidratação e revitalização dos lábios. Dá cor ao lábio pálido e
+                        rejuvenesce o aspecto da boca, com um acabamento incrivelmente natural.
+                    </p>
+                    <button
+                        class="w-full bg-sage text-white font-bold py-3 px-6 rounded-xl flex items-center justify-center gap-2 hover:bg-sage/90 transition-colors">
+                        <span class="material-symbols-outlined">mood</span> Agendar Hydra Lips
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Hidratação Facial -->
+        <section class="px-4">
+            <div
+                class="bg-sage/5 dark:bg-background-dark/50 rounded-xl overflow-hidden shadow-sm border border-sage/5 flex flex-col md:flex-row-reverse group hover:shadow-md transition-shadow">
+                <div class="aspect-[16/10] md:aspect-square w-full md:w-1/2 bg-cover bg-center"
+                    data-alt="Facial hydration"
+                    style="background-image: url('https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=800&q=80');">
+                </div>
+                <div class="p-6 md:p-10 lg:p-12 md:w-1/2 flex flex-col justify-center">
+                    <h3 class="text-forest dark:text-primary text-2xl md:text-3xl font-bold mb-3 md:mb-5">Hidratação
+                        Facial</h3>
+                    <p class="text-slate-600 dark:text-slate-400 mb-6 leading-relaxed">
+                        A hidratação facial recupera a água perdida pela pele, reestabelecendo a barreira cutânea e
+                        garantindo uma pele com viço, elasticidade e protegida contra agressões externas.
+                    </p>
+                    <button
+                        class="w-full bg-sage text-white font-bold py-3 px-6 rounded-xl flex items-center justify-center gap-2 hover:bg-sage/90 transition-colors">
+                        <span class="material-symbols-outlined">spa</span> Agendar Hidratação
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Depilação a Laser -->
+        <section class="px-4">
+            <div
+                class="bg-white dark:bg-background-dark/50 rounded-xl overflow-hidden shadow-sm border border-sage/5 md:flex md:items-stretch group hover:shadow-md transition-shadow">
+                <div class="aspect-[16/10] md:aspect-square w-full md:w-1/2 bg-cover bg-center"
+                    data-alt="Laser hair removal"
+                    style="background-image: url('https://images.unsplash.com/photo-1552693673-1bf958298935?auto=format&fit=crop&w=800&q=80');">
+                </div>
+                <div class="p-6 md:p-10 lg:p-12 md:w-1/2 flex flex-col justify-center">
+                    <h3 class="text-forest dark:text-primary text-2xl md:text-3xl font-bold mb-3 md:mb-5">Depilação a
+                        Laser</h3>
+                    <p class="text-slate-600 dark:text-slate-400 mb-6 leading-relaxed">
+                        Eliminação dos pelos de forma rápida e duradoura. Tratamento ideal para todos os tipos de pele
+                        que desejam se livrar dos métodos convencionais dolorosos e rotineiros de depilação.
+                    </p>
+                    <button
+                        class="w-full bg-sage text-white font-bold py-3 px-6 rounded-xl flex items-center justify-center gap-2 hover:bg-sage/90 transition-colors">
+                        <span class="material-symbols-outlined">bolt</span> Agendar Depilação
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Microagulhamento -->
+        <section class="px-4">
+            <div
+                class="bg-sage/5 dark:bg-background-dark/50 rounded-xl overflow-hidden shadow-sm border border-sage/5 flex flex-col md:flex-row-reverse group hover:shadow-md transition-shadow">
+                <div class="aspect-[16/10] md:aspect-square w-full md:w-1/2 bg-cover bg-center"
+                    data-alt="Microneedling skincare"
+                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA0ZNsj5sDcjCnrnrqEUiymN5TBiY80INoOtemKozALjSCzpBheP5i3fEoalO7et0F5f_A3r8UzOk8zoxGak_Co6nC08EXB_PionDStom5ebNOWuZ3GOdte8vW6ppYnBVBcYwI3DvA9_DxFf21iGDpPhcOhbmBxbaCDXxuLH0SHZeg4Dt8IEL8FArTtlztYnOcu1zsjCUbZHGwGs46tVf15dBc8hduzgg4ZG2lTy5DYOo3FmdmABAvPQTpI2b3LIP7VyMU_K0Bm3abC');">
+                </div>
+                <div class="p-6 md:p-10 lg:p-12 md:w-1/2 flex flex-col justify-center">
+                    <h3 class="text-forest dark:text-primary text-2xl md:text-3xl font-bold mb-3 md:mb-5">
+                        Microagulhamento</h3>
+                    <p class="text-slate-600 dark:text-slate-400 mb-6 leading-relaxed">
+                        Procedimento que utiliza pequenas agulhas para induzir a produção de colágeno. Excelente para
+                        cicatrizes de acne, manchas, flacidez e para promover o rejuvenescimento global do rosto.
+                    </p>
+                    <button
+                        class="w-full bg-sage text-white font-bold py-3 px-6 rounded-xl flex items-center justify-center gap-2 hover:bg-sage/90 transition-colors">
+                        <span class="material-symbols-outlined">healing</span> Agendar Sessão
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. Intradermoterapia -->
+        <section class="px-4">
+            <div
+                class="bg-white dark:bg-background-dark/50 rounded-xl overflow-hidden shadow-sm border border-sage/5 md:flex md:items-stretch group hover:shadow-md transition-shadow">
+                <div class="aspect-[16/10] md:aspect-square w-full md:w-1/2 bg-cover bg-center"
+                    data-alt="Intradermotherapy aesthetic treatment"
+                    style="background-image: url('https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=800&q=80');">
+                </div>
+                <div class="p-6 md:p-10 lg:p-12 md:w-1/2 flex flex-col justify-center">
+                    <h3 class="text-forest dark:text-primary text-2xl md:text-3xl font-bold mb-3 md:mb-5">
+                        Intradermoterapia</h3>
+                    <p class="text-slate-600 dark:text-slate-400 mb-6 leading-relaxed">
+                        Aplicação de medicamentos ativos na pele ou subcutâneo para resolver queixas específicas, como
+                        flacidez, estrias, gordura localizada ou celulite. Altamente eficaz e direto ao ponto.
+                    </p>
+                    <button
+                        class="w-full bg-sage text-white font-bold py-3 px-6 rounded-xl flex items-center justify-center gap-2 hover:bg-sage/90 transition-colors">
+                        <span class="material-symbols-outlined">vaccines</span> Agendar Sessão
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. Secagem de Vasinhos -->
+        <section class="px-4">
+            <div
+                class="bg-sage/5 dark:bg-background-dark/50 rounded-xl overflow-hidden shadow-sm border border-sage/5 flex flex-col md:flex-row-reverse group hover:shadow-md transition-shadow">
+                <div class="aspect-[16/10] md:aspect-square w-full md:w-1/2 bg-cover bg-center"
+                    data-alt="Vein drying aesthetics"
+                    style="background-image: url('https://images.unsplash.com/photo-1519494665675-9610f666b6c0?auto=format&fit=crop&w=800&q=80');">
+                </div>
+                <div class="p-6 md:p-10 lg:p-12 md:w-1/2 flex flex-col justify-center">
+                    <h3 class="text-forest dark:text-primary text-2xl md:text-3xl font-bold mb-3 md:mb-5">Secagem de
+                        Vasinhos</h3>
+                    <p class="text-slate-600 dark:text-slate-400 mb-6 leading-relaxed">
+                        Procedimento minimamente invasivo e seguro (PEIM) para eliminar microvasinhos indesejados nas
+                        pernas. Devolve a aparência uniforme à pele da área tratada.
+                    </p>
+                    <button
+                        class="w-full bg-sage text-white font-bold py-3 px-6 rounded-xl flex items-center justify-center gap-2 hover:bg-sage/90 transition-colors">
+                        <span class="material-symbols-outlined">accessibility_new</span> Agendar Sessão
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 11. Preenchimento Facial -->
+        <section class="px-4">
+            <div
+                class="bg-white dark:bg-background-dark/50 rounded-xl overflow-hidden shadow-sm border border-sage/5 md:flex md:items-stretch group hover:shadow-md transition-shadow">
+                <div class="aspect-[16/10] md:aspect-square w-full md:w-1/2 bg-cover bg-center"
+                    data-alt="Facial fillers"
+                    style="background-image: url('https://images.unsplash.com/photo-1596755389378-c31d21fd1273?auto=format&fit=crop&w=800&q=80');">
+                </div>
+                <div class="p-6 md:p-10 lg:p-12 md:w-1/2 flex flex-col justify-center">
+                    <h3 class="text-forest dark:text-primary text-2xl md:text-3xl font-bold mb-3 md:mb-5">Preenchimento
+                        Facial</h3>
+                    <p class="text-slate-600 dark:text-slate-400 mb-6 leading-relaxed">
+                        Utilização de ácido hialurônico para devolver o volume perdido, suavizar depressões faciais
+                        (como bigode chinês) e redefinir o contorno, promovendo harmonia facial imediata.
+                    </p>
+                    <button
+                        class="w-full bg-sage text-white font-bold py-3 px-6 rounded-xl flex items-center justify-center gap-2 hover:bg-sage/90 transition-colors">
+                        <span class="material-symbols-outlined">masks</span> Agendar Preenchimento
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 12. Bioestimuladores de Colágeno -->
+        <section class="px-4">
+            <div
+                class="bg-sage/5 dark:bg-background-dark/50 rounded-xl overflow-hidden shadow-sm border border-sage/5 flex flex-col md:flex-row-reverse group hover:shadow-md transition-shadow">
+                <div class="aspect-[16/10] md:aspect-square w-full md:w-1/2 bg-cover bg-center"
+                    data-alt="Collagen biostimulator treatment"
+                    style="background-image: url('https://images.unsplash.com/photo-1650380846879-6dc5251edef8?auto=format&fit=crop&w=800&q=80');">
+                </div>
+                <div class="p-6 md:p-10 lg:p-12 md:w-1/2 flex flex-col justify-center">
+                    <h3 class="text-forest dark:text-primary text-2xl md:text-3xl font-bold mb-3 md:mb-5">
+                        Bioestimuladores de Colágeno</h3>
+                    <p class="text-slate-600 dark:text-slate-400 mb-6 leading-relaxed">
+                        Substâncias injetáveis que estimulam o corpo a produzir seu próprio colágeno. O melhor
+                        tratamento a longo prazo para o combate eficaz à flacidez e ganho de firmeza na pele.
+                    </p>
+                    <button
+                        class="w-full bg-sage text-white font-bold py-3 px-6 rounded-xl flex items-center justify-center gap-2 hover:bg-sage/90 transition-colors">
+                        <span class="material-symbols-outlined">favorite</span> Agendar Sessão
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 13. E muitoooo maisss... -->
+        <section class="px-4 pb-8 pt-4">
+            <div
+                class="bg-primary/10 border border-primary/20 dark:bg-primary/5 rounded-xl p-8 md:p-12 text-center shadow-sm relative overflow-hidden">
+                <div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent"></div>
+                <div class="relative z-10 flex flex-col items-center">
+                    <span class="material-symbols-outlined text-primary text-5xl mb-3">auto_awesome</span>
+                    <h3 class="text-forest dark:text-primary text-2xl md:text-4xl font-extrabold mb-4 tracking-tight">E
+                        muitoooo maisss ...</h3>
+                    <p class="text-slate-700 dark:text-slate-300 text-lg max-w-2xl mx-auto leading-relaxed">
+                        Nossa clínica oferece uma gama completa de soluções estéticas e fisioterapêuticas focadas
+                        exclusivamente na sua saúde, beleza e satisfação. Agende uma avaliação e descubra o protocolo
+                        perfeito para as suas necessidades!
+                    </p>
+                    <a href="#agendamento"
+                        class="mt-8 bg-forest hover:bg-forest/90 text-white font-extrabold py-4 px-8 rounded-xl shadow-lg transition-all hover:-translate-y-1 inline-flex items-center justify-center gap-2">
+                        <span class="material-symbols-outlined">chat</span> Falar com um Especialista
+                    </a>
+                </div>
+            </div>
+        </section>
+        <section class="bg-beige-warm/50 dark:bg-forest/10 px-6 py-16">
+            <div class="max-w-md mx-auto">
+                <div class="text-center mb-10">
+                    <h2 class="text-forest dark:text-primary text-3xl font-extrabold mb-4">Pré-Agendamento</h2>
+                    <p class="text-sage dark:text-slate-300 text-sm leading-relaxed">
+                        Dê o primeiro passo para o seu equilíbrio. Preencha os campos abaixo e entraremos em contato.
+                    </p>
+                </div>
+                <form class="space-y-4">
+                    <div class="flex flex-col gap-1.5">
+                        <label class="text-xs font-bold text-forest dark:text-sage uppercase tracking-wider ml-1"
+                            for="name">Nome Completo</label>
+                        <input
+                            class="w-full p-3.5 border border-sage/20 rounded-xl bg-white/80 dark:bg-background-dark focus:ring-sage focus:border-sage text-sm"
+                            id="name" placeholder="Como podemos te chamar?" required="" type="text" />
+                    </div>
+                    <div class="flex flex-col gap-1.5">
+                        <label class="text-xs font-bold text-forest dark:text-sage uppercase tracking-wider ml-1"
+                            for="whatsapp">WhatsApp</label>
+                        <input
+                            class="w-full p-3.5 border border-sage/20 rounded-xl bg-white/80 dark:bg-background-dark focus:ring-sage focus:border-sage text-sm"
+                            id="whatsapp" placeholder="(00) 00000-0000" required="" type="tel" />
+                    </div>
+                    <div class="flex flex-col gap-1.5">
+                        <label class="text-xs font-bold text-forest dark:text-sage uppercase tracking-wider ml-1"
+                            for="service">Serviço de Interesse</label>
+                        <select
+                            class="w-full p-3.5 border border-sage/20 rounded-xl bg-white/80 dark:bg-background-dark focus:ring-sage focus:border-sage text-sm appearance-none"
+                            id="service">
+                            <option value="botox">Botox</option>
+                            <option value="skinbooster">Skinbooster</option>
+                            <option value="peeling">Peeling Facial</option>
+                            <option value="limpeza">Limpeza de Pele</option>
+                            <option value="hydralips">Hydra Lips Gloss</option>
+                            <option value="hidratacao">Hidratação Facial</option>
+                            <option value="laser">Depilação a Laser</option>
+                            <option value="microagulhamento">Microagulhamento</option>
+                            <option value="intradermoterapia">Intradermoterapia</option>
+                            <option value="vasinhos">Secagem de Vasinhos</option>
+                            <option value="preenchimento">Preenchimento Facial</option>
+                            <option value="bioestimuladores">Bioestimuladores de Colágeno</option>
+                            <option value="outro">Outro / E muito mais...</option>
+                        </select>
+                    </div>
+                    <div class="flex flex-col gap-1.5">
+                        <label class="text-xs font-bold text-forest dark:text-sage uppercase tracking-wider ml-1"
+                            for="date">Data/Período Preferencial</label>
+                        <input
+                            class="w-full p-3.5 border border-sage/20 rounded-xl bg-white/80 dark:bg-background-dark focus:ring-sage focus:border-sage text-sm"
+                            id="date" placeholder="Ex: Segunda à tarde" type="text" />
+                    </div>
+                    <button
+                        class="w-full bg-forest hover:bg-forest/90 text-white font-extrabold py-4 px-6 rounded-xl mt-6 shadow-lg shadow-forest/20 transition-all flex items-center justify-center gap-2"
+                        type="submit">
+                        <span class="material-symbols-outlined">send</span>
+                        Solicitar Agendamento
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-beige-warm dark:bg-background-dark border-t border-sage/10 px-6 py-10 pb-24">
+        <div class="flex flex-col gap-6">
+            <div>
+                <h4 class="text-forest dark:text-primary font-bold text-lg mb-2">Clínica Estética & Fisioterapia</h4>
+                <p class="text-sage dark:text-slate-400 text-sm flex items-start gap-2">
+                    <span class="material-symbols-outlined text-sm pt-1">location_on</span>
+                    Rua Armando Della Bianca, 163 - Cajuru<br />Curitiba - PR
+                </p>
+            </div>
+            <div>
+                <h4 class="text-forest dark:text-primary font-bold text-sm uppercase tracking-widest mb-2">Horários</h4>
+                <p class="text-sage dark:text-slate-400 text-sm">Aberto · Fecha 18:00</p>
+            </div>
+            <div class="pt-6 border-t border-sage/10">
+                <p class="text-sage/60 dark:text-slate-500 text-xs">
+                    © 2024 Clínica Dra. Natália Carolaine. Todos os direitos reservados.
+                </p>
+            </div>
+        </div>
+    </footer>
+    <nav
+        class="md:hidden fixed bottom-0 left-0 right-0 bg-white/95 dark:bg-background-dark/95 backdrop-blur-lg border-t border-sage/10 px-4 pb-6 pt-2 flex justify-between items-center z-50">
+        <a class="flex flex-col items-center gap-1 text-sage" href="index.html">
+            <span class="material-symbols-outlined">home</span>
+            <span class="text-[10px] font-medium">Início</span>
+        </a>
+        <a class="flex flex-col items-center gap-1 text-forest dark:text-primary" href="tratamentos.html">
+            <span class="material-symbols-outlined fill-[1]">favorite</span>
+            <span class="text-[10px] font-bold">Tratamentos</span>
+        </a>
+        <a class="flex flex-col items-center gap-1 text-sage" href="sobre.html">
+            <span class="material-symbols-outlined">group</span>
+            <span class="text-[10px] font-medium">Equipe</span>
+        </a>
+        <a class="flex flex-col items-center gap-1 text-sage" href="faq.html">
+            <span class="material-symbols-outlined">help</span>
+            <span class="text-[10px] font-medium">FAQ</span>
+        </a>
+    </nav>
+
+</body>
+
+</html>
